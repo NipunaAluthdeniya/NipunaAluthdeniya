@@ -19,4 +19,4 @@ I build production web applications end to end, from MySQL schemas and REST APIs
 
 ## 📫 Connect
 
-[LinkedIn](https://www.linkedin.com/in/nipuna-aluthdeniya) · [Portfolio](https://www.nipunaaluthdeniya.me) · [Email](mailto:nipunaaluthdeniya@gmail.com) · [Medium](https://medium.com/@nipunaaluthdeniya)
+[LinkedIn](https://www.linkedin.com/in/nipuna-aluthdeniya) · [Portfolio](https://www.nipunaaluthdeniya.me) · [Email](mailto:nipunaaluthdeniya@gmail.com)
